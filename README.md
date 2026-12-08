@@ -1,6 +1,6 @@
 ### Oi, eu sou o Victor
 
-Arquiteto de software na Coin Nodes e fundador da Yelvo. O que eu mais faço é pegar sistema lento, feio ou difícil de manter e deixar bom: estrutura, performance e interface.
+Arquiteto de software na Coin Nodes, com foco em fintech. O que eu mais faço é pegar sistema lento, feio ou difícil de manter e deixar bom: estrutura, performance e interface.
 
 - Refatoração por partes, sem parar o que já está rodando
 - Interface e marca: design system, identidade visual e telas
