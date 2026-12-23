@@ -25,7 +25,7 @@ Também construo produtos com IA: integro modelos de linguagem (LLM) a sistemas 
 
 ### Projetos
 
-- **[Plannu](https://github.com/VictorRocha-dev/plannu):** app de finanças pessoais de código aberto (MIT) que criei e lancei, do design ao servidor. Next.js 16 e React 19 com BFF, API em Java 25 e Spring Boot 4 (Spring Modulith), PostgreSQL e Keycloak, e um servidor MCP para assistentes de IA consultarem e lançarem com login. [Ver no ar](https://plannu.com.br)
+- **[Plannu](https://github.com/VictorRocha-dev/plannu):** app de finanças pessoais de código aberto (MIT) que nasceu porque eu queria largar o app que pagava e ter um do meu jeito. Next.js 16 e React 19 no front, API em Java 25 com Spring Boot 4 (Spring Modulith), PostgreSQL e Keycloak. Tem servidor MCP: você conecta o Claude ou outro assistente de IA e ele consulta seus gastos e faz lançamentos por você. [Ver no ar](https://plannu.com.br)
 - **Banco digital:** plataforma web e apps Android e iOS, com crédito, financiamento com FGTS, antecipação de recebíveis e camada antifraude.
 - **Plataforma de trading white label:** 62 ativos em tempo real, no Kubernetes e Microsoft Azure, com o carregamento da tela principal mais de 76% mais rápido.
 - **SaaS com IA:** triagem de 2.800 artigos científicos em 20 minutos, por US$ 0,19, com embeddings e LLM.
